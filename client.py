@@ -73,7 +73,6 @@ with socket.socket(socket.AF_INET, socket.SOCK_STREAM) as s:
                 
             command = msg.strip().upper()
             
-            # ดักจับคำสั่ง HELP ที่ฝั่ง Client ทันที
             if command == "HELP":
                 print(f"\n{C_SYS}Available Commands:{C_RESET}")
                 print(f"{C_SYS}  JOIN <#room> <name> : Enter a chat room{C_RESET}")

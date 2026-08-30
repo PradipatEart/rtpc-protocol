@@ -10,7 +10,8 @@
 * **[Network Protocol.pdf](./Network%20Protocol.pdf)** - เอกสารรายงานการออกแบบโปรโตคอล
 * **[server.py](./server.py)** - Source Code สำหรับรันเซิร์ฟเวอร์
 * **[client.py](./client.py)** - Source Code สำหรับรันไคลเอนต์
-* **Video Presentation:** [Link](ใส่ลิงก์คลิปที่นี่)
+* **Video Presentation:** [Link](https://youtu.be/odvnQCibUU0)
+* **Slide Presentation:** [Canva Link](https://canva.link/g0jj3kpoyvra3re)
 
 ## 2. How to Run
 
